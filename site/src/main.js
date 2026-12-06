@@ -43,7 +43,12 @@ if (library) {
   });
 }
 
-initPacer(document.querySelector('[data-pacer]'));
+// A pacer that can't start must not take the rest of the page's script down with it.
+try {
+  initPacer(document.querySelector('[data-pacer]'));
+} catch (error) {
+  console.error(error);
+}
 
 // Language menus: remember an explicit choice (the default-language home page uses it to
 // skip its browser-language redirect), and close the menu on outside click or Escape.

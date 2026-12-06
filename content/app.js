@@ -123,7 +123,18 @@ export const techniques = [
     "category": "hrv",
     "minutes": 10,
     "hue": 340,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 5,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 5,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Resonance Breathing",
       "de": "Resonanzatmung",
@@ -156,7 +167,18 @@ export const techniques = [
     "category": "hrv",
     "minutes": 10,
     "hue": 328,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 6,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Coherent Breathing",
       "de": "Kohärente Atmung",
@@ -189,7 +211,18 @@ export const techniques = [
     "category": "hrv",
     "minutes": 5,
     "hue": 352,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 5,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 5,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Heart-Focused Breathing",
       "de": "Herzfokussierte Atmung",
@@ -222,7 +255,18 @@ export const techniques = [
     "category": "calm",
     "minutes": 6,
     "hue": 190,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Relaxing Breath",
       "de": "Entspannende Atmung",
@@ -255,7 +299,18 @@ export const techniques = [
     "category": "calm",
     "minutes": 5,
     "hue": 202,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 5,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 5,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Ocean Breath (Ujjayi)",
       "de": "Ozeanatmung (Ujjayi)",
@@ -288,7 +343,18 @@ export const techniques = [
     "category": "calm",
     "minutes": 5,
     "hue": 178,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Humming Bee Breath",
       "de": "Bienenatmung",
@@ -321,7 +387,18 @@ export const techniques = [
     "category": "calm",
     "minutes": 4,
     "hue": 214,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Cooling Breath (Sitali)",
       "de": "Kühlende Atmung (Sitali)",
@@ -354,7 +431,23 @@ export const techniques = [
     "category": "stress",
     "minutes": 3,
     "hue": 150,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 2,
+        "scale": 1
+      },
+      {
+        "kind": "inhale",
+        "seconds": 1,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Physiological Sigh",
       "de": "Physiologischer Seufzer",
@@ -387,7 +480,18 @@ export const techniques = [
     "category": "stress",
     "minutes": 5,
     "hue": 138,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 7,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 11,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "7-11 Breathing",
       "de": "7-11-Atmung",
@@ -420,7 +524,18 @@ export const techniques = [
     "category": "stress",
     "minutes": 2,
     "hue": 162,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 3,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Lion's Breath",
       "de": "Löwenatmung",
@@ -453,7 +568,23 @@ export const techniques = [
     "category": "sleep",
     "minutes": 4,
     "hue": 285,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "hold",
+        "seconds": 7,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 8,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "4-7-8 Breathing",
       "de": "4-7-8-Atmung",
@@ -486,7 +617,18 @@ export const techniques = [
     "category": "sleep",
     "minutes": 6,
     "hue": 297,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 8,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "2:1 Breathing",
       "de": "2:1-Atmung",
@@ -519,7 +661,18 @@ export const techniques = [
     "category": "sleep",
     "minutes": 5,
     "hue": 273,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Moon Breath (Chandra Bhedana)",
       "de": "Mondatmung (Chandra Bhedana)",
@@ -554,7 +707,22 @@ export const techniques = [
     "hue": 28,
     "phases": [
       {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "hold",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
         "kind": "exhale",
+        "seconds": 4,
+        "scale": 0.8
+      },
+      {
+        "kind": "hold",
         "seconds": 4,
         "scale": 0.8
       }
@@ -592,6 +760,16 @@ export const techniques = [
     "minutes": 5,
     "hue": 40,
     "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "hold",
+        "seconds": 4,
+        "scale": 1.15
+      },
       {
         "kind": "exhale",
         "seconds": 4,
@@ -632,9 +810,19 @@ export const techniques = [
     "hue": 16,
     "phases": [
       {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
         "kind": "hold",
         "seconds": 2,
         "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 4,
+        "scale": 0.8
       },
       {
         "kind": "hold",
@@ -674,7 +862,23 @@ export const techniques = [
     "category": "focus",
     "minutes": 5,
     "hue": 52,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 3,
+        "scale": 1.05
+      },
+      {
+        "kind": "exhale",
+        "seconds": 3,
+        "scale": 0.85
+      },
+      {
+        "kind": "hold",
+        "seconds": 4,
+        "scale": 0.85
+      }
+    ],
     "name": {
       "en": "Buteyko Breathing",
       "de": "Buteyko-Atmung",
@@ -708,6 +912,11 @@ export const techniques = [
     "minutes": 3,
     "hue": 4,
     "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 3,
+        "scale": 1.15
+      },
       {
         "kind": "exhale",
         "seconds": 6,
@@ -746,7 +955,18 @@ export const techniques = [
     "category": "energy",
     "minutes": 4,
     "hue": 75,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 4,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Sun Breath (Surya Bhedana)",
       "de": "Sonnenatmung (Surya Bhedana)",
@@ -779,7 +999,18 @@ export const techniques = [
     "category": "energy",
     "minutes": 2,
     "hue": 88,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 1,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 1,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Bellows Breath (Bhastrika)",
       "de": "Blasebalgatmung (Bhastrika)",
@@ -812,7 +1043,18 @@ export const techniques = [
     "category": "foundations",
     "minutes": 6,
     "hue": 236,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 6,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Diaphragmatic Breathing",
       "de": "Zwerchfellatmung",
@@ -846,6 +1088,11 @@ export const techniques = [
     "minutes": 8,
     "hue": 248,
     "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 4,
+        "scale": 1.15
+      },
       {
         "kind": "exhale",
         "seconds": 4,
@@ -884,7 +1131,28 @@ export const techniques = [
     "category": "foundations",
     "minutes": 5,
     "hue": 260,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 2,
+        "scale": 0.92
+      },
+      {
+        "kind": "inhale",
+        "seconds": 2,
+        "scale": 1.03
+      },
+      {
+        "kind": "inhale",
+        "seconds": 2,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 6,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Three-Part Breath (Dirga)",
       "de": "Dreistufige Atmung (Dirga)",
@@ -917,7 +1185,18 @@ export const techniques = [
     "category": "foundations",
     "minutes": 3,
     "hue": 224,
-    "phases": [],
+    "phases": [
+      {
+        "kind": "inhale",
+        "seconds": 2,
+        "scale": 1.15
+      },
+      {
+        "kind": "exhale",
+        "seconds": 4,
+        "scale": 0.8
+      }
+    ],
     "name": {
       "en": "Pursed-Lip Breathing",
       "de": "Lippenbremse",
