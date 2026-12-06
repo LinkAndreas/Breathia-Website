@@ -32,19 +32,32 @@ function localized(key) {
 // Technique(id: "…", … category: .x, … recommendedDuration: n, phases: [ … ], … hue: n)
 const techniquePattern =
   /Technique\(\s*id: "([^"]+)".*?category: \.(\w+).*?recommendedDuration: (\d+).*?phases: \[(.*?)\],.*?hue: (\d+)/gs;
-const phasePattern = /\.(inhale|exhale|hold)\((\d+)(?:,\s*scale:\s*([\d.]+))?\)/g;
+// .inhale(n), .hold(n, scale: s), .exhale(n, cue: .a, .b) — the cues are the app's spoken hints,
+// which the website doesn't show.
+const phasePattern = /\.(inhale|exhale|hold)\((\d+)(?:,\s*scale:\s*([\d.]+))?(?:,\s*cue:[^)]*)?\)/g;
+const phaseStart = /\.(?:inhale|exhale|hold)\(/g;
 const defaultScale = { inhale: 1.15, exhale: 0.8 };
+
+function parsePhases(id, source) {
+  const phases = [...source.matchAll(phasePattern)].map(([, kind, seconds, scale]) => ({
+    kind,
+    seconds: Number(seconds),
+    scale: scale ? Number(scale) : defaultScale[kind],
+  }));
+  // A phase written in a form the pattern doesn't know would otherwise just go missing.
+  const written = [...source.matchAll(phaseStart)].length;
+  if (phases.length === 0 || phases.length !== written) {
+    throw new Error(`Read ${phases.length} of ${written} phases of "${id}" — has TechniqueCatalog.swift changed shape?`);
+  }
+  return phases;
+}
 
 const techniques = [...catalogSource.matchAll(techniquePattern)].map(([, id, category, duration, phases, hue]) => ({
   id,
   category,
   minutes: Number(duration) / 60,
   hue: Number(hue),
-  phases: [...phases.matchAll(phasePattern)].map(([, kind, seconds, scale]) => ({
-    kind,
-    seconds: Number(seconds),
-    scale: scale ? Number(scale) : defaultScale[kind],
-  })),
+  phases: parsePhases(id, phases),
   name: localized(`technique.${id}.name`),
   purpose: localized(`technique.${id}.purpose`),
 }));
