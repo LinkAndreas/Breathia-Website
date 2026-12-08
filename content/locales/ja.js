@@ -18,6 +18,8 @@ export default {
     sections: 'セクション',
     download: 'ダウンロード',
     appStoreBadge: 'App Storeからダウンロード',
+    directDownload: 'Mac版を直接ダウンロード',
+    directDownloadLabel: 'BreathiaのMac版をディスクイメージ（DMG）としてApp Storeを使わずにダウンロード',
     language: '言語',
     chooseLanguage: '言語を選択',
     home: 'ホーム',
@@ -199,6 +201,7 @@ export default {
     iconAlt: 'BreathiaのAppアイコン',
     title: 'ひと呼吸。<br />そして、もうひと呼吸。',
     lede: 'Breathiaは、iPhone、iPad、Mac、Apple Watch向けにApp Storeで無料配信中です。',
+    directNote: 'MacでApp Storeを使いたくない場合は、直接ダウンロードもご利用いただけます。Appleによる公証済みの同じAppですが、自動ではアップデートされません。',
     meta: '11言語に対応',
   },
 
