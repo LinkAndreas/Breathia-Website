@@ -554,6 +554,7 @@ export function renderHome(lang, t) {
           <h2 class="cta__title reveal" id="cta-title">${t.cta.title}</h2>
           <p class="cta__lede reveal">${t.cta.lede}</p>
           ${storeBadge(t, lang, { height: 56 })}
+          <p class="cta__note reveal">${t.cta.directNote}</p>
           <p class="cta__meta reveal">${t.cta.meta}</p>
         </div>
       </section>`;

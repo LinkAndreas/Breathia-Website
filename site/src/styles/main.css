@@ -500,6 +500,37 @@ button {
   width: auto;
 }
 
+/* The direct (DMG) download of the Mac app: an outlined button of the badge's height, so it
+   reads as the secondary choice beside the App Store badge. */
+.direct-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  height: var(--badge-h);
+  padding-inline: calc(var(--badge-h) * 0.38);
+  border: 1px solid rgb(255 255 255 / 0.45);
+  border-radius: calc(var(--badge-h) / 5);
+  color: #fff;
+  font-size: calc(var(--badge-h) * 0.33);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.direct-download:hover {
+  background: rgb(255 255 255 / 0.1);
+  border-color: rgb(255 255 255 / 0.75);
+}
+.direct-download svg {
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 /* ---------- Devices ---------- */
 .device {
   position: relative;
@@ -1486,6 +1517,13 @@ button {
   margin: 1.25rem 0 1.25rem;
   font-size: var(--fs-lede);
   color: rgb(255 255 255 / 0.82);
+}
+.cta__note {
+  max-width: 34rem;
+  margin: 0.75rem auto 0;
+  font-size: 0.875rem;
+  color: rgb(255 255 255 / 0.85);
+  text-shadow: 0 1px 12px rgb(11 20 64 / 0.6);
 }
 .cta__meta {
   margin-top: 1.5rem;

@@ -9,6 +9,8 @@ export const site = {
   url: siteUrl,
   appStoreId,
   appStoreUrl: `https://apps.apple.com/app/id${appStoreId}`,
+  /** The notarized Mac app as a disk image, attached to every GitHub release by CI. */
+  directDownloadUrl: 'https://github.com/LinkAndreas/Breathia/releases/latest/download/Breathia.dmg',
   feedbackEmail: 'feedback@linkandreas.de',
   sourceUrl: 'https://github.com/LinkAndreas/Breathia',
   privacyEmail: 'privacy@linkandreas.de',

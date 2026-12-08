@@ -18,6 +18,8 @@ export default {
     sections: 'Abschnitte',
     download: 'Laden',
     appStoreBadge: 'Laden im App Store',
+    directDownload: 'Direkter Download für Mac',
+    directDownloadLabel: 'Breathia für Mac als Disk-Image (DMG) laden, ohne den App Store',
     language: 'Sprache',
     chooseLanguage: 'Sprache wählen',
     home: 'Startseite',
@@ -199,6 +201,7 @@ export default {
     iconAlt: 'Das Breathia-App-Icon',
     title: 'Atme einmal durch.<br />Und dann noch einmal.',
     lede: 'Breathia gibt es kostenlos im App Store – für iPhone, iPad, Mac und Apple Watch.',
+    directNote: 'Lieber ohne App Store auf dem Mac? Der direkte Download ist dieselbe App, von Apple notarisiert – aktualisiert sich aber nicht selbst.',
     meta: 'Verfügbar in 11 Sprachen',
   },
 
