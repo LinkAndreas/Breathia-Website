@@ -18,6 +18,8 @@ export default {
     sections: '섹션',
     download: '다운로드',
     appStoreBadge: 'App Store에서 다운로드하기',
+    directDownload: 'Mac용 직접 다운로드',
+    directDownloadLabel: 'App Store 없이 Mac용 Breathia를 디스크 이미지(DMG)로 다운로드',
     language: '언어',
     chooseLanguage: '언어 선택',
     home: '홈',
@@ -199,6 +201,7 @@ export default {
     iconAlt: 'Breathia 앱 아이콘',
     title: '숨을 한 번 쉬고,<br />한 번 더 쉬어 보세요.',
     lede: 'Breathia는 App Store에서 iPhone, iPad, Mac, Apple Watch용으로 무료로 제공돼요.',
+    directNote: 'Mac에서 App Store를 사용하고 싶지 않으신가요? 직접 다운로드도 Apple의 공증을 받은 같은 앱이지만, 자동으로 업데이트되지는 않습니다.',
     meta: '11개 언어 지원',
   },
 

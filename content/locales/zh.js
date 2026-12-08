@@ -18,6 +18,8 @@ export default {
     sections: '版块',
     download: '下载',
     appStoreBadge: '在 App Store 下载',
+    directDownload: 'Mac 版直接下载',
+    directDownloadLabel: '不经过 App Store，以磁盘映像（DMG）下载 Breathia Mac 版',
     language: '语言',
     chooseLanguage: '选择语言',
     home: '首页',
@@ -199,6 +201,7 @@ export default {
     iconAlt: 'Breathia App 图标',
     title: '深吸一口气。<br />再来一次。',
     lede: 'Breathia 可在 App Store 免费下载，适用于 iPhone、iPad、Mac 和 Apple Watch。',
+    directNote: '不想在 Mac 上使用 App Store？直接下载的是同一款经 Apple 公证的 App，但不会自动更新。',
     meta: '支持 11 种语言',
   },
 
